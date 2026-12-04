@@ -240,7 +240,7 @@ h2 {
     --orbita_curva: cubic-bezier(0.65, 0, 0.35, 1);
     --orbita_diametro: clamp(52em, 86vw, 80em);
     --orbita_rotacao: 0deg;
-    --hero_mancha: #9b235f;
+    --hero_mancha: #9c4e3b;
     --titulo_direcao: 1;
     position: relative;
     overflow: hidden;
@@ -279,6 +279,10 @@ h2 {
 
 .fundo_pacoca {
     background: radial-gradient(ellipse at 83% 48%, #63402f, #301727 55%, #210b21 85%);
+}
+
+.fundo_ovomaltine {
+    background: radial-gradient(ellipse at 83% 48%, #61363d, #321a2e 55%, #210b21 85%);
 }
 
 .hero_mancha {
@@ -757,6 +761,16 @@ h2 {
 
 .cor_pacoca {
     background: #a0693c;
+}
+
+.sabor_ovomaltine {
+    grid-column: 1 / -1;
+}
+
+.sabor_preco {
+    margin-left: auto;
+    font-size: 0.875rem;
+    white-space: nowrap;
 }
 
 .pedido_adicional {

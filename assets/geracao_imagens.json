@@ -37,6 +37,23 @@
         }
     ],
     "observacoes": "Imagens ilustrativas geradas a partir da referência; não representam confirmação de sabores ou ingredientes. O prompt efetivo de cada variante é a concatenação do prompt_base, uma quebra de linha e o prompt_complementar. As dimensões efetivamente retornadas foram 1024 × 1536. Os arquivos utilizados foram convertidos para WebP sem perdas, com preservação dos PNGs.",
+    "ovomaltine": {
+        "referencia": "ovomaltine.jpeg (foto enviada pelo usuário)",
+        "prompt": "Use case: background-extraction. Precisely isolate the single Shake Mix Açaí Ovomaltine bottle from the supplied real photograph for its place in a product carousel. The image is the edit target. Remove only the table, wall and cast shadow, with a true transparent alpha background. Preserve the actual bottle exactly, including its proportions, purple ribbed cap, light cream and purple açaí streaks, and its original black Shake Mix label, logo and typography. Keep cap and base fully visible. Center the complete bottle on a portrait 2:3 canvas, so the bottle occupies about 92% of the height with transparent margin, retaining its natural slim proportions. No new branding, new words, added ingredients, scenery, floor, external shadow, glow, fake condensation, or redesign. The result should look like the same photo with the background removed.",
+        "versoes_responsivas": [
+            "assets/garrafa_ovomaltine_480.webp",
+            "assets/garrafa_ovomaltine_768.webp"
+        ]
+    },
+    "arte_ovomaltine": {
+        "referencia_produto": "ovomaltine.jpeg (foto enviada pelo usuário)",
+        "referencia_estilo": "assets/garrafa_rosa_480.webp",
+        "prompt": "Use case: product-mockup / style-transfer. Create one polished photorealistic studio product asset for the Shake Mix Açaí orbital hero, one single Ovomaltine bottle. Image 1 is the user's original product photo and identity reference. Image 2 is the existing Shake Mix carousel bottle and the photography, framing and packaging style reference only. Match Image 2's visual series closely: direct straight-on upright front view, centered alignment, matching medium-height clear round-shouldered bottle silhouette, ribbed purple screw cap, black square brand sticker of the same scale and placement, appealing crisp texture, subtle realistic chilled droplets, controlled softbox highlights, collector-quality product catalog photography. Keep Image 1's actual Ovomaltine contents visually distinct from the other flavors: pale ivory creamy base, fine dark malt speckles and natural purple açaí marbling throughout the top/mid sections. Do not copy the pink filling of Image 2, invent a chocolate layer or show additional ingredients, flavor logos or text. Reproduce the existing Shake Mix Açaí logo and its \"EXPRESSO NA GARRAFA\" line on the black sticker faithfully; no price or any additional printed text. Target vertical 2:3 canvas, bottle occupies about 96% of the image height with a safe margin and cap and base both fully inside the frame. Actual transparent alpha around the entire bottle, clean isolated edges, no background color, checkerboard, floor, external cast shadow, glow, props, splashes, or decoration. Deliver an appetizing, real looking product photo that looks like it was shot in the same session as Image 2.",
+        "versoes_responsivas": [
+            "assets/garrafa_ovomaltine_arte_480.webp",
+            "assets/garrafa_ovomaltine_arte_768.webp"
+        ]
+    },
     "preparo_responsivo": {
         "ferramenta": "ImageMagick",
         "formato": "WebP",

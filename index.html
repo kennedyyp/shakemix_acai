@@ -38,7 +38,8 @@
     <main id="conteudo">
         <section id="inicio" aria-labelledby="inicio_titulo">
             <div class="hero_fundos" aria-hidden="true">
-                <div class="hero_fundo fundo_rosa ativo"></div>
+                <div class="hero_fundo fundo_ovomaltine ativo"></div>
+                <div class="hero_fundo fundo_rosa"></div>
                 <div class="hero_fundo fundo_dourado"></div>
                 <div class="hero_fundo fundo_acai"></div>
                 <div class="hero_fundo fundo_pacoca"></div>
@@ -48,7 +49,7 @@
                 <div class="hero_txt">
                     <p class="chamada"><span></span>Expresso na garrafa</p>
                     <h1 id="inicio_titulo">Seu açaí.<br><span>Seu momento.</span></h1>
-                    <p class="hero_desc"><strong>500 ml por R$ 20,00.</strong><br>Escolha sua musse favorita.</p>
+                    <p class="hero_desc"><strong>500 ml a partir de R$ 20,00.</strong><br>Escolha seu sabor favorito.</p>
                     <div class="hero_botoes">
                         <a class="botao" href="#cardapio"><svg aria-hidden="true"><use href="#icone_garrafa"/></svg>Escolher meu açaí</a>
                         <a class="botao botao_borda" href="https://wa.me/5573981666018" data-pedido="geral" target="_blank" rel="noopener noreferrer">Falar com a loja</a>
@@ -57,35 +58,40 @@
                     <div class="hero_controles" role="group" aria-label="Controles das apresentações" hidden>
                         <button class="orbita_anterior" type="button" aria-controls="orbita">Anterior</button>
                         <div class="orbita_pontos">
-                            <button class="orbita_ponto ativo" type="button" aria-label="Ver musse de morango" aria-controls="orbita" aria-current="true" data-slide="0"></button>
-                            <button class="orbita_ponto" type="button" aria-label="Ver musse de maracujá" aria-controls="orbita" data-slide="1"></button>
-                            <button class="orbita_ponto" type="button" aria-label="Ver musse de leite Ninho" aria-controls="orbita" data-slide="2"></button>
-                            <button class="orbita_ponto" type="button" aria-label="Ver musse de paçoca" aria-controls="orbita" data-slide="3"></button>
+                            <button class="orbita_ponto ativo" type="button" aria-label="Ver Ovomaltine" aria-controls="orbita" aria-current="true" data-slide="0"></button>
+                            <button class="orbita_ponto" type="button" aria-label="Ver musse de morango" aria-controls="orbita" data-slide="1"></button>
+                            <button class="orbita_ponto" type="button" aria-label="Ver musse de maracujá" aria-controls="orbita" data-slide="2"></button>
+                            <button class="orbita_ponto" type="button" aria-label="Ver musse de leite Ninho" aria-controls="orbita" data-slide="3"></button>
+                            <button class="orbita_ponto" type="button" aria-label="Ver musse de paçoca" aria-controls="orbita" data-slide="4"></button>
                         </div>
                         <button class="orbita_proximo" type="button" aria-controls="orbita">Próximo</button>
                     </div>
                     <button class="orbita_pausa" type="button" aria-pressed="false" aria-controls="orbita" hidden>Pausar animação</button>
                     <p class="hero_legenda">Imagens ilustrativas.</p>
-                    <p class="somente_leitor" id="orbita_estado" role="status" aria-live="polite" aria-atomic="true">Apresentação 1 de 4: musse de morango.</p>
+                    <p class="somente_leitor" id="orbita_estado" role="status" aria-live="polite" aria-atomic="true">Apresentação 1 de 5: Ovomaltine.</p>
                 </div>
                 <div class="hero_visual" id="orbita" role="region" aria-roledescription="carrossel" aria-label="Apresentações Shake Mix. Troca automática, com rolagem ou com as setas do teclado." tabindex="0">
                     <div class="hero_titulos" aria-hidden="true">
-                        <span class="hero_titulo" style="--titulo_cor: #ff88c2; --titulo_escala: 0.7">MORANGO</span>
+                        <span class="hero_titulo" style="--titulo_cor: #f5c28f; --titulo_escala: 0.52">OVOMALTINE</span>
+                        <span class="hero_titulo" style="--titulo_cor: #ff88c2; --titulo_escala: 0.7" hidden>MORANGO</span>
                         <span class="hero_titulo" style="--titulo_cor: #f0c171; --titulo_escala: 0.63" hidden>MARACUJÁ</span>
                         <span class="hero_titulo" style="--titulo_cor: #f4dfc7; --titulo_escala: 0.52" hidden>LEITE NINHO</span>
                         <span class="hero_titulo" style="--titulo_cor: #dfac83; --titulo_escala: 0.8" hidden>PAÇOCA</span>
                     </div>
                     <div class="orbita_roda">
-                        <div class="orbita_posicao ativo" style="--angulo: 225deg" role="group" aria-roledescription="slide" aria-label="1 de 4: musse de morango">
-                            <img class="orbita_produto" src="assets/garrafa_rosa_480.webp" srcset="assets/garrafa_rosa_480.webp 480w, assets/garrafa_rosa_768.webp 768w, assets/garrafa_rosa.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí roxo e creme rosa, apresentação ilustrativa" width="768" height="1152" fetchpriority="high" draggable="false">
+                        <div class="orbita_posicao ativo" style="--angulo: 225deg" role="group" aria-roledescription="slide" aria-label="1 de 5: Ovomaltine">
+                            <img class="orbita_produto" src="assets/garrafa_ovomaltine_arte_480.webp" srcset="assets/garrafa_ovomaltine_arte_480.webp 480w, assets/garrafa_ovomaltine_arte_768.webp 768w" sizes="(max-width: 360px) 160px, (max-width: 550px) 44vw, (max-width: 760px) 240px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa de açaí com Ovomaltine da Shake Mix" width="768" height="1152" fetchpriority="high" draggable="false">
                         </div>
-                        <div class="orbita_posicao" style="--angulo: 135deg" role="group" aria-roledescription="slide" aria-label="2 de 4: musse de maracujá" aria-hidden="true">
+                        <div class="orbita_posicao" style="--angulo: 153deg" role="group" aria-roledescription="slide" aria-label="2 de 5: musse de morango" aria-hidden="true">
+                            <img class="orbita_produto" src="assets/garrafa_rosa_480.webp" srcset="assets/garrafa_rosa_480.webp 480w, assets/garrafa_rosa_768.webp 768w, assets/garrafa_rosa.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí roxo e creme rosa, apresentação ilustrativa" width="768" height="1152" decoding="async" fetchpriority="low" draggable="false">
+                        </div>
+                        <div class="orbita_posicao" style="--angulo: 81deg" role="group" aria-roledescription="slide" aria-label="3 de 5: musse de maracujá" aria-hidden="true">
                             <img class="orbita_produto" src="assets/garrafa_dourada_480.webp" srcset="assets/garrafa_dourada_480.webp 480w, assets/garrafa_dourada_768.webp 768w, assets/garrafa_dourada.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí roxo e creme dourado, apresentação ilustrativa" width="768" height="1152" decoding="async" fetchpriority="low" draggable="false">
                         </div>
-                        <div class="orbita_posicao" style="--angulo: 45deg" role="group" aria-roledescription="slide" aria-label="3 de 4: musse de leite Ninho" aria-hidden="true">
+                        <div class="orbita_posicao" style="--angulo: 9deg" role="group" aria-roledescription="slide" aria-label="4 de 5: musse de leite Ninho" aria-hidden="true">
                             <img class="orbita_produto" src="assets/garrafa_acai_480.webp" srcset="assets/garrafa_acai_480.webp 480w, assets/garrafa_acai_768.webp 768w, assets/garrafa_acai.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí predominantemente roxo, apresentação ilustrativa" width="768" height="1152" decoding="async" fetchpriority="low" draggable="false">
                         </div>
-                        <div class="orbita_posicao" style="--angulo: -45deg" role="group" aria-roledescription="slide" aria-label="4 de 4: musse de paçoca" aria-hidden="true">
+                        <div class="orbita_posicao" style="--angulo: -63deg" role="group" aria-roledescription="slide" aria-label="5 de 5: musse de paçoca" aria-hidden="true">
                             <img class="orbita_produto" src="assets/garrafa_dourada_480.webp" srcset="assets/garrafa_dourada_480.webp 480w, assets/garrafa_dourada_768.webp 768w, assets/garrafa_dourada.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí e creme, apresentação ilustrativa" width="768" height="1152" decoding="async" fetchpriority="low" draggable="false">
                         </div>
                     </div>
@@ -106,18 +112,19 @@
                 <div class="cardapio_intro">
                     <p class="chamada">Monte seu pedido</p>
                     <h2 id="cardapio_titulo">Seu açaí,<br>do seu jeito<span>.</span></h2>
-                    <div class="cardapio_preco"><span>Garrafa de 500 ml</span><strong>R$ 20,00</strong></div>
-                    <p>Escolha sua musse favorita e, se quiser, dê um toque a mais com Nutella.</p>
+                    <div class="cardapio_preco"><span>Garrafa de 500 ml a partir de</span><strong>R$ 20,00</strong></div>
+                    <p>Escolha seu sabor e, se quiser, adicione Nutella.</p>
                     <a class="cardapio_original" href="assets/cardapio.jpeg" target="_blank" rel="noopener noreferrer">Ver cardápio original</a>
                 </div>
                 <form id="pedido" class="cardapio_pedido" aria-label="Escolher açaí de 500 ml">
                     <fieldset class="pedido_sabores" disabled>
-                        <legend>Qual musse você quer?</legend>
+                        <legend>Qual sabor você quer?</legend>
                         <div class="sabores">
                             <label class="sabor"><input type="radio" name="sabor" value="morango" required><span class="sabor_cor cor_morango" aria-hidden="true"></span><span>Morango</span></label>
                             <label class="sabor"><input type="radio" name="sabor" value="maracuja" required><span class="sabor_cor cor_maracuja" aria-hidden="true"></span><span>Maracujá</span></label>
                             <label class="sabor"><input type="radio" name="sabor" value="ninho" required><span class="sabor_cor cor_ninho" aria-hidden="true"></span><span>Leite Ninho</span></label>
                             <label class="sabor"><input type="radio" name="sabor" value="pacoca" required><span class="sabor_cor cor_pacoca" aria-hidden="true"></span><span>Paçoca</span></label>
+                            <label class="sabor sabor_ovomaltine"><input type="radio" name="sabor" value="ovomaltine" required><span>Ovomaltine</span><strong class="sabor_preco">R$ 22,00</strong></label>
                         </div>
                     </fieldset>
                     <label class="pedido_adicional"><input type="checkbox" id="pedido_nutella" name="nutella" disabled><span>Adicionar Nutella<small>Um toque a mais na sua garrafa</small></span><strong>+ R$ 7,00</strong></label>
@@ -136,7 +143,7 @@
                     <p>Escolha seu açaí.<br>O resto a gente combina na conversa.</p>
                 </div>
                 <div class="passos">
-                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_garrafa"/></svg></div><h3>Escolha o seu</h3><p>Escolha sua musse no cardápio e adicione Nutella, se quiser.</p></article>
+                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_garrafa"/></svg></div><h3>Escolha o seu</h3><p>Escolha seu sabor no cardápio e adicione Nutella, se quiser.</p></article>
                     <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_conversa"/></svg></div><h3>Chame no WhatsApp</h3><p>Conte o que você quer e confirme os itens e o valor do seu pedido.</p></article>
                     <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_entrega"/></svg></div><h3>Combine a entrega</h3><p>Informe sua região e combine a disponibilidade, a entrega e o pagamento.</p></article>
                 </div>
@@ -147,7 +154,7 @@
             <div class="limite duvidas_conteudo">
                 <div class="revela"><p class="chamada">Antes de pedir</p><h2 id="duvidas_titulo">Pode perguntar.</h2><p class="duvidas_desc">Se ficar alguma dúvida, é só chamar a gente.</p></div>
                 <div class="perguntas revela">
-                    <details><summary>Quais são os sabores e os preços?<span aria-hidden="true"></span></summary><p>A garrafa de 500 ml custa R$ 20,00. Escolha entre musse de morango, maracujá, leite Ninho e paçoca. O adicional de Nutella custa R$ 7,00. Confirme a disponibilidade e a taxa de entrega com a loja.</p></details>
+                    <details><summary>Quais são os sabores e os preços?<span aria-hidden="true"></span></summary><p>Na garrafa de 500 ml, os sabores com musse de morango, maracujá, leite Ninho ou paçoca custam R$ 20,00. Ovomaltine custa R$ 22,00. O adicional de Nutella custa R$ 7,00. Confirme a disponibilidade e a taxa de entrega com a loja.</p></details>
                     <details><summary>Tem entrega para a minha região?<span aria-hidden="true"></span></summary><p>Informe seu bairro no WhatsApp para consultar a área atendida, a taxa e a previsão de entrega. Combine essas informações com a loja antes de confirmar.</p></details>
                     <details><summary>Como faço o pagamento?<span aria-hidden="true"></span></summary><p>As formas de pagamento são combinadas diretamente com a loja pelo WhatsApp, junto da confirmação do seu pedido.</p></details>
                 </div>

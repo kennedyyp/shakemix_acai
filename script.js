@@ -70,16 +70,17 @@ function iniciar_pedido() {
         { id: "morango", nome: "Morango" },
         { id: "maracuja", nome: "Maracujá" },
         { id: "ninho", nome: "Leite Ninho" },
-        { id: "pacoca", nome: "Paçoca" }
+        { id: "pacoca", nome: "Paçoca" },
+        { id: "ovomaltine", nome: "Ovomaltine", preco: 2200, rotulo: "Sabor" }
     ];
-    const preco = 2000;
+    const preco_base = 2000;
     const preco_nutella = 700;
     const moeda = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 
     function atualizar_pedido() {
         const selecionado = pedido.querySelector('input[name="sabor"]:checked');
         const sabor = opcoes.find((opcao) => opcao.id === selecionado?.value);
-        const total = preco + (nutella.checked ? preco_nutella : 0);
+        const total = (sabor?.preco ?? preco_base) + (nutella.checked ? preco_nutella : 0);
         const total_formatado = moeda.format(total / 100);
         valor.textContent = total_formatado;
         fixo_valor.textContent = total_formatado;
@@ -94,7 +95,7 @@ function iniciar_pedido() {
         }
 
         const adicional = nutella.checked ? `Nutella (+ ${moeda.format(preco_nutella / 100)})` : "Sem Nutella";
-        const mensagem = `Olá, Shake Mix! Quero fazer este pedido:\n\n1 garrafa de açaí — 500 ml\nMusse: ${sabor.nome}\nAdicional: ${adicional}\nValor dos itens: ${total_formatado}\n\nPode confirmar a disponibilidade, a taxa de entrega e o valor total?`;
+        const mensagem = `Olá, Shake Mix! Quero fazer este pedido:\n\n1 garrafa de açaí — 500 ml\n${sabor.rotulo ?? "Musse"}: ${sabor.nome}\nAdicional: ${adicional}\nValor dos itens: ${total_formatado}\n\nPode confirmar a disponibilidade, a taxa de entrega e o valor total?`;
         const url = `https://wa.me/${contato.telefone}?text=${encodeURIComponent(mensagem)}`;
         enviar.href = url;
         fixo.href = url;
@@ -139,6 +140,7 @@ function iniciar_orbita() {
     }
 
     const produtos = [
+        { id: "ovomaltine", titulo: "OVOMALTINE", nome: "Ovomaltine", escala: 0.52, cor_titulo: "#f5c28f", cor_mancha: "#9c4e3b", imagem: "assets/garrafa_ovomaltine_arte_480.webp" },
         { id: "morango", titulo: "MORANGO", nome: "musse de morango", escala: 0.7, cor_titulo: "#ff88c2", cor_mancha: "#9b235f", imagem: "assets/garrafa_rosa_480.webp" },
         { id: "maracuja", titulo: "MARACUJÁ", nome: "musse de maracujá", escala: 0.63, cor_titulo: "#f0c171", cor_mancha: "#b78336", imagem: "assets/garrafa_dourada_480.webp" },
         { id: "ninho", titulo: "LEITE NINHO", nome: "musse de leite Ninho", escala: 0.52, cor_titulo: "#f4dfc7", cor_mancha: "#987898", imagem: "assets/garrafa_acai_480.webp" },
@@ -158,7 +160,7 @@ function iniciar_orbita() {
     }
 
     const intervalo_automatico = 5000;
-    const limite_scroll = 2;
+    const limite_scroll = produtos.length - 1;
     const passo = 360 / produtos.length;
     let indice = 0;
     let rotacao = 0;
