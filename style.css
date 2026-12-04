@@ -1064,6 +1064,31 @@ h2 {
     color: var(--branco);
 }
 
+.rodape_credito {
+    border-top: 1px solid var(--borda);
+    color: var(--cinza);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.rodape_credito a {
+    display: inline-flex;
+    min-height: 3.5rem;
+    align-items: center;
+    gap: 0.3em;
+    padding-inline: 0.65em;
+}
+
+.rodape_credito a > span:first-child {
+    color: var(--rosa_claro);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.rodape_credito a:hover > span:first-child {
+    color: var(--branco);
+}
+
 .pedido_fixo {
     display: none;
 }
