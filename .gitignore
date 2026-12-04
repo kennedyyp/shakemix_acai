@@ -1,0 +1,18 @@
+# Configurações locais do ambiente e dos agentes
+/.agent/
+/.agents/
+/.aws/
+/.codex/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+/tmp/

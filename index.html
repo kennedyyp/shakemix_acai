@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#210b21">
+    <meta name="description" content="Shake Mix Açaí: expresso na garrafa. Consulte o cardápio e faça seu pedido diretamente com a loja pelo WhatsApp.">
+    <title>Shake Mix Açaí — Expresso na garrafa</title>
+    <link rel="icon" href="assets/logo_256.webp" type="image/webp">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <svg class="icones" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="icone_whatsapp" viewBox="0 0 24 24"><path d="M20.5 3.5A11.7 11.7 0 0 0 2.1 17.6L.5 23.5l6-1.6A11.7 11.7 0 0 0 20.5 3.5ZM12 21a9.5 9.5 0 0 1-4.9-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.5 9.5 0 1 1 12 21Zm5.2-7.1c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.6.2l-.9 1c-.2.2-.3.2-.6.1-1.6-.8-2.7-1.7-3.5-3.2-.2-.3.1-.4.6-1 .1-.2.2-.4.1-.6l-.9-2.1c-.2-.5-.4-.4-.6-.4h-.6c-.2 0-.5.1-.7.3-.7.7-1 1.5-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.2 5 4.5 1.8.8 2.6.9 3.5.7.6-.1 1.7-.7 1.9-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4Z" fill="currentColor"/></symbol>
+        <symbol id="icone_garrafa" viewBox="0 0 32 32"><path d="M12 3h8v5l3 5v14a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V13l3-5V3Zm0 4h8M9 17h14M9 24h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+        <symbol id="icone_conversa" viewBox="0 0 32 32"><path d="M27 15a11 11 0 0 1-11 11 12 12 0 0 1-5-1l-7 3 2-7a11 11 0 1 1 21-6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 12h12M10 17h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+        <symbol id="icone_entrega" viewBox="0 0 32 32"><path d="M3 9h16v15H3V9Zm16 5h6l4 6v4H19V14ZM1 14h8M1 19h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="9" cy="25" r="3" fill="var(--roxo)" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="25" r="3" fill="var(--roxo)" stroke="currentColor" stroke-width="1.7"/></symbol>
+    </svg>
+
+    <header id="cabecalho">
+        <div class="limite cabecalho_conteudo">
+            <a class="marca" href="#inicio" aria-label="Shake Mix Açaí — início">
+                <img class="logo" src="assets/logo_256.webp" srcset="assets/logo_256.webp 256w, assets/logo_512.webp 512w" sizes="(max-width: 760px) 74px, 119px" alt="Shake Mix Açaí, expresso na garrafa" width="150" height="150" fetchpriority="high">
+            </a>
+            <button class="menu_btn" type="button" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu" hidden><span></span><span></span></button>
+            <nav id="navegacao" aria-label="Navegação principal">
+                <a href="#cardapio">Cardápio</a>
+                <a href="#como_pedir">Como pedir</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <a class="botao cabecalho_btn" href="https://wa.me/5573981666018" data-pedido="geral" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Pedir no WhatsApp</a>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section id="inicio" aria-labelledby="inicio_titulo">
+            <div class="hero_fundos" aria-hidden="true">
+                <div class="hero_fundo fundo_rosa ativo"></div>
+                <div class="hero_fundo fundo_dourado"></div>
+                <div class="hero_fundo fundo_acai"></div>
+                <div class="hero_fundo fundo_pacoca"></div>
+            </div>
+            <div class="hero_mancha" aria-hidden="true"></div>
+            <div class="limite hero">
+                <div class="hero_txt">
+                    <p class="chamada"><span></span>Expresso na garrafa</p>
+                    <h1 id="inicio_titulo">Seu açaí.<br><span>Seu momento.</span></h1>
+                    <p class="hero_desc"><strong>500 ml por R$ 20,00.</strong><br>Escolha sua musse favorita.</p>
+                    <div class="hero_botoes">
+                        <a class="botao" href="#cardapio"><svg aria-hidden="true"><use href="#icone_garrafa"/></svg>Escolher meu açaí</a>
+                        <a class="botao botao_borda" href="https://wa.me/5573981666018" data-pedido="geral" target="_blank" rel="noopener noreferrer">Falar com a loja</a>
+                    </div>
+                    <p class="hero_nota">Direto com a loja. Sem cadastro.</p>
+                    <div class="hero_controles" role="group" aria-label="Controles das apresentações" hidden>
+                        <button class="orbita_anterior" type="button" aria-controls="orbita">Anterior</button>
+                        <div class="orbita_pontos">
+                            <button class="orbita_ponto ativo" type="button" aria-label="Ver musse de morango" aria-controls="orbita" aria-current="true" data-slide="0"></button>
+                            <button class="orbita_ponto" type="button" aria-label="Ver musse de maracujá" aria-controls="orbita" data-slide="1"></button>
+                            <button class="orbita_ponto" type="button" aria-label="Ver musse de leite Ninho" aria-controls="orbita" data-slide="2"></button>
+                            <button class="orbita_ponto" type="button" aria-label="Ver musse de paçoca" aria-controls="orbita" data-slide="3"></button>
+                        </div>
+                        <button class="orbita_proximo" type="button" aria-controls="orbita">Próximo</button>
+                    </div>
+                    <button class="orbita_pausa" type="button" aria-pressed="false" aria-controls="orbita" hidden>Pausar animação</button>
+                    <p class="hero_legenda">Imagens ilustrativas.</p>
+                    <p class="somente_leitor" id="orbita_estado" role="status" aria-live="polite" aria-atomic="true">Apresentação 1 de 4: musse de morango.</p>
+                </div>
+                <div class="hero_visual" id="orbita" role="region" aria-roledescription="carrossel" aria-label="Apresentações Shake Mix. Troca automática, com rolagem ou com as setas do teclado." tabindex="0">
+                    <div class="hero_titulos" aria-hidden="true">
+                        <span class="hero_titulo" style="--titulo_cor: #ff88c2; --titulo_escala: 0.7">MORANGO</span>
+                        <span class="hero_titulo" style="--titulo_cor: #f0c171; --titulo_escala: 0.63" hidden>MARACUJÁ</span>
+                        <span class="hero_titulo" style="--titulo_cor: #f4dfc7; --titulo_escala: 0.52" hidden>LEITE NINHO</span>
+                        <span class="hero_titulo" style="--titulo_cor: #dfac83; --titulo_escala: 0.8" hidden>PAÇOCA</span>
+                    </div>
+                    <div class="orbita_roda">
+                        <div class="orbita_posicao ativo" style="--angulo: 225deg" role="group" aria-roledescription="slide" aria-label="1 de 4: musse de morango">
+                            <img class="orbita_produto" src="assets/garrafa_rosa_480.webp" srcset="assets/garrafa_rosa_480.webp 480w, assets/garrafa_rosa_768.webp 768w, assets/garrafa_rosa.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí roxo e creme rosa, apresentação ilustrativa" width="768" height="1152" fetchpriority="high" draggable="false">
+                        </div>
+                        <div class="orbita_posicao" style="--angulo: 135deg" role="group" aria-roledescription="slide" aria-label="2 de 4: musse de maracujá" aria-hidden="true">
+                            <img class="orbita_produto" src="assets/garrafa_dourada_480.webp" srcset="assets/garrafa_dourada_480.webp 480w, assets/garrafa_dourada_768.webp 768w, assets/garrafa_dourada.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí roxo e creme dourado, apresentação ilustrativa" width="768" height="1152" decoding="async" fetchpriority="low" draggable="false">
+                        </div>
+                        <div class="orbita_posicao" style="--angulo: 45deg" role="group" aria-roledescription="slide" aria-label="3 de 4: musse de leite Ninho" aria-hidden="true">
+                            <img class="orbita_produto" src="assets/garrafa_acai_480.webp" srcset="assets/garrafa_acai_480.webp 480w, assets/garrafa_acai_768.webp 768w, assets/garrafa_acai.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí predominantemente roxo, apresentação ilustrativa" width="768" height="1152" decoding="async" fetchpriority="low" draggable="false">
+                        </div>
+                        <div class="orbita_posicao" style="--angulo: -45deg" role="group" aria-roledescription="slide" aria-label="4 de 4: musse de paçoca" aria-hidden="true">
+                            <img class="orbita_produto" src="assets/garrafa_dourada_480.webp" srcset="assets/garrafa_dourada_480.webp 480w, assets/garrafa_dourada_768.webp 768w, assets/garrafa_dourada.webp 1024w" sizes="(max-width: 360px) 150px, (max-width: 550px) 41vw, (max-width: 760px) 224px, (max-width: 1000px) 240px, (max-width: 1400px) 24vw, 336px" alt="Garrafa Shake Mix com açaí e creme, apresentação ilustrativa" width="768" height="1152" decoding="async" fetchpriority="low" draggable="false">
+                        </div>
+                    </div>
+                    <span class="hero_assinatura" aria-hidden="true">Feito para o seu momento.</span>
+                </div>
+            </div>
+            <div class="limite hero_rodape">
+                <p><svg aria-hidden="true"><use href="#icone_garrafa"/></svg>Açaí na garrafa</p>
+                <span class="separador" aria-hidden="true"></span>
+                <p><svg aria-hidden="true"><use href="#icone_entrega"/></svg>Delivery</p>
+                <span class="separador" aria-hidden="true"></span>
+                <p><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Pedido pelo WhatsApp</p>
+            </div>
+        </section>
+
+        <section id="cardapio" aria-labelledby="cardapio_titulo">
+            <div class="limite cardapio_conteudo revela">
+                <div class="cardapio_intro">
+                    <p class="chamada">Monte seu pedido</p>
+                    <h2 id="cardapio_titulo">Seu açaí,<br>do seu jeito<span>.</span></h2>
+                    <div class="cardapio_preco"><span>Garrafa de 500 ml</span><strong>R$ 20,00</strong></div>
+                    <p>Escolha sua musse favorita e, se quiser, dê um toque a mais com Nutella.</p>
+                    <a class="cardapio_original" href="assets/cardapio.jpeg" target="_blank" rel="noopener noreferrer">Ver cardápio original</a>
+                </div>
+                <form id="pedido" class="cardapio_pedido" aria-label="Escolher açaí de 500 ml">
+                    <fieldset class="pedido_sabores" disabled>
+                        <legend>Qual musse você quer?</legend>
+                        <div class="sabores">
+                            <label class="sabor"><input type="radio" name="sabor" value="morango" required><span class="sabor_cor cor_morango" aria-hidden="true"></span><span>Morango</span></label>
+                            <label class="sabor"><input type="radio" name="sabor" value="maracuja" required><span class="sabor_cor cor_maracuja" aria-hidden="true"></span><span>Maracujá</span></label>
+                            <label class="sabor"><input type="radio" name="sabor" value="ninho" required><span class="sabor_cor cor_ninho" aria-hidden="true"></span><span>Leite Ninho</span></label>
+                            <label class="sabor"><input type="radio" name="sabor" value="pacoca" required><span class="sabor_cor cor_pacoca" aria-hidden="true"></span><span>Paçoca</span></label>
+                        </div>
+                    </fieldset>
+                    <label class="pedido_adicional"><input type="checkbox" id="pedido_nutella" name="nutella" disabled><span>Adicionar Nutella<small>Um toque a mais na sua garrafa</small></span><strong>+ R$ 7,00</strong></label>
+                    <div class="pedido_resumo"><span>Sua garrafa <small>500 ml · entrega a combinar</small></span><output id="pedido_valor" aria-live="polite">R$ 20,00</output></div>
+                    <a class="botao botao_roxo" id="pedido_enviar" href="https://wa.me/5573981666018" data-pedido="cardapio" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Pedir no WhatsApp</a>
+                    <p class="pedido_observacao">Confirme a disponibilidade, a entrega e o pagamento com a loja.</p>
+                    <noscript><p class="pedido_observacao">Informe o sabor e o adicional diretamente na conversa pelo WhatsApp.</p></noscript>
+                </form>
+            </div>
+        </section>
+
+        <section id="como_pedir" aria-labelledby="pedido_titulo">
+            <div class="limite">
+                <div class="secao_topo revela">
+                    <div><p class="chamada">Da vontade ao pedido</p><h2 id="pedido_titulo">É simples assim.</h2></div>
+                    <p>Escolha seu açaí.<br>O resto a gente combina na conversa.</p>
+                </div>
+                <div class="passos">
+                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_garrafa"/></svg></div><h3>Escolha o seu</h3><p>Escolha sua musse no cardápio e adicione Nutella, se quiser.</p></article>
+                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_conversa"/></svg></div><h3>Chame no WhatsApp</h3><p>Conte o que você quer e confirme os itens e o valor do seu pedido.</p></article>
+                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_entrega"/></svg></div><h3>Combine a entrega</h3><p>Informe sua região e combine a disponibilidade, a entrega e o pagamento.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="duvidas" aria-labelledby="duvidas_titulo">
+            <div class="limite duvidas_conteudo">
+                <div class="revela"><p class="chamada">Antes de pedir</p><h2 id="duvidas_titulo">Pode perguntar.</h2><p class="duvidas_desc">Se ficar alguma dúvida, é só chamar a gente.</p></div>
+                <div class="perguntas revela">
+                    <details><summary>Quais são os sabores e os preços?<span aria-hidden="true"></span></summary><p>A garrafa de 500 ml custa R$ 20,00. Escolha entre musse de morango, maracujá, leite Ninho e paçoca. O adicional de Nutella custa R$ 7,00. Confirme a disponibilidade e a taxa de entrega com a loja.</p></details>
+                    <details><summary>Tem entrega para a minha região?<span aria-hidden="true"></span></summary><p>Informe seu bairro no WhatsApp para consultar a área atendida, a taxa e a previsão de entrega. Combine essas informações com a loja antes de confirmar.</p></details>
+                    <details><summary>Como faço o pagamento?<span aria-hidden="true"></span></summary><p>As formas de pagamento são combinadas diretamente com a loja pelo WhatsApp, junto da confirmação do seu pedido.</p></details>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" aria-labelledby="contato_titulo">
+            <div class="limite contato_conteudo revela">
+                <p class="chamada">Shake Mix Açaí</p>
+                <h2 id="contato_titulo">Bateu vontade?<br><span>A gente resolve.</span></h2>
+                <a class="botao" href="https://wa.me/5573981666018" data-pedido="geral" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Quero meu Shake Mix</a>
+                <a class="contato_telefone" href="tel:+5573981666018">(73) 98166-6018</a>
+            </div>
+            <span class="contato_marca" aria-hidden="true">SHAKE MIX</span>
+        </section>
+    </main>
+
+    <footer id="rodape"><div class="limite rodape_conteudo"><a class="rodape_nome" href="#inicio">Shake Mix <span>Açaí.</span></a><p>Expresso na garrafa.</p><a href="https://wa.me/5573981666018" data-pedido="atendimento" target="_blank" rel="noopener noreferrer">Consultar atendimento</a></div></footer>
+
+    <div class="pedido_fixo"><div class="pedido_fixo_info"><span>Garrafa · 500 ml</span><strong id="pedido_fixo_valor">R$ 20,00</strong></div><a class="botao" id="pedido_fixo_btn" href="#cardapio">Escolher meu açaí</a></div>
+</body>
+</html>

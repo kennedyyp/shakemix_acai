@@ -1,0 +1,46 @@
+{
+    "ferramenta": "image_gen.imagegen",
+    "modo": "ferramenta integrada",
+    "referencia": "assets/referencia.jpeg",
+    "transparent_background": true,
+    "prompt_base": "Use case: background-extraction. The provided Shake Mix Açaí promotional image is the edit target and exact brand reference. Extract ONE SINGLE actual Shake Mix Açaí bottle as a clean photograph for an orbital product carousel. Preserve the original product proportions: broad clear squat/medium-height plastic beverage bottle, rounded shoulders, purple ribbed screw cap, black rectangular label with the original pink/white/green \"Shake mix AÇAÍ\" logo and tagline \"EXPRESSO NA GARRAFA\". Reproduce the source label lettering and brand faithfully, no redesign. Front facing bottle, perfectly upright, entire cap and base visible, centered, tightly composed with a safe small margin. Realistic thick purple açaí texture, appetizing natural cream swirl, restrained original condensation, believable photograph not CGI. Truly TRANSPARENT alpha background. No background, floor, plinth, shadows outside the bottle, fruit, leaves, splashes, typography outside the label, extra logos, or additional bottles. Portrait composition, target 768 by 1152 pixels.",
+    "variantes": [
+        {
+            "id": "rosa",
+            "prompt_complementar": "Choose the source's prominent central bottle with rich pink cream swirled into dark purple açaí. Only this one bottle, with pink cream prominently visible. No yellow cream.",
+            "png_original": "assets/garrafa_rosa.png",
+            "arquivo_utilizado": "assets/garrafa_rosa.webp",
+            "versoes_responsivas": [
+                "assets/garrafa_rosa_480.webp",
+                "assets/garrafa_rosa_768.webp"
+            ]
+        },
+        {
+            "id": "dourado",
+            "prompt_complementar": "Choose the source's yellow/golden cream and dark purple açaí bottle, visible near the left-center of the flyer. Only this one bottle, golden yellow cream swirls prominently visible. No pink cream.",
+            "png_original": "assets/garrafa_dourada.png",
+            "arquivo_utilizado": "assets/garrafa_dourada.webp",
+            "versoes_responsivas": [
+                "assets/garrafa_dourada_480.webp",
+                "assets/garrafa_dourada_768.webp"
+            ]
+        },
+        {
+            "id": "acai",
+            "prompt_complementar": "Choose the source's leftmost dark purple açaí bottle: mostly rich deep-purple açaí, just a narrow soft pink cream streak along one side, predominately deep açaí purple. Only this one bottle, no yellow or red fruit, not the pink-dominant bottle.",
+            "png_original": "assets/garrafa_acai.png",
+            "arquivo_utilizado": "assets/garrafa_acai.webp",
+            "versoes_responsivas": [
+                "assets/garrafa_acai_480.webp",
+                "assets/garrafa_acai_768.webp"
+            ]
+        }
+    ],
+    "observacoes": "Imagens ilustrativas geradas a partir da referência; não representam confirmação de sabores ou ingredientes. O prompt efetivo de cada variante é a concatenação do prompt_base, uma quebra de linha e o prompt_complementar. As dimensões efetivamente retornadas foram 1024 × 1536. Os arquivos utilizados foram convertidos para WebP sem perdas, com preservação dos PNGs.",
+    "preparo_responsivo": {
+        "ferramenta": "ImageMagick",
+        "formato": "WebP",
+        "qualidade": 84,
+        "originais_preservados": true
+    }
+}
