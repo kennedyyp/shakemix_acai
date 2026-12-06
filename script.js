@@ -5,6 +5,7 @@ const contato = {
     mensagens: {
         geral: "Olá, Shake Mix! Quero fazer um pedido de açaí. Pode me enviar o cardápio?",
         cardapio: "Olá, Shake Mix! Gostaria de consultar os sabores, tamanhos e valores disponíveis.",
+        frete: "Olá, Shake Mix! Poderia confirmar se entregam no meu bairro e qual é a taxa?",
         atendimento: "Olá, Shake Mix! Quais são os horários de atendimento e as regiões de entrega?"
     }
 };
@@ -52,79 +53,6 @@ if (menu_btn && navegacao) {
 }
 
 const movimento_reduzido = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-function iniciar_pedido() {
-    const pedido = document.querySelector("#pedido");
-    const sabores = document.querySelector(".pedido_sabores");
-    const nutella = document.querySelector("#pedido_nutella");
-    const valor = document.querySelector("#pedido_valor");
-    const enviar = document.querySelector("#pedido_enviar");
-    const fixo = document.querySelector("#pedido_fixo_btn");
-    const fixo_valor = document.querySelector("#pedido_fixo_valor");
-
-    if (!pedido || !sabores || !nutella || !valor || !enviar || !fixo || !fixo_valor) {
-        return;
-    }
-
-    const opcoes = [
-        { id: "morango", nome: "Morango" },
-        { id: "maracuja", nome: "Maracujá" },
-        { id: "ninho", nome: "Leite Ninho" },
-        { id: "pacoca", nome: "Paçoca" },
-        { id: "ovomaltine", nome: "Ovomaltine", preco: 2200, rotulo: "Sabor" }
-    ];
-    const preco_base = 2000;
-    const preco_nutella = 700;
-    const moeda = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
-
-    function atualizar_pedido() {
-        const selecionado = pedido.querySelector('input[name="sabor"]:checked');
-        const sabor = opcoes.find((opcao) => opcao.id === selecionado?.value);
-        const total = (sabor?.preco ?? preco_base) + (nutella.checked ? preco_nutella : 0);
-        const total_formatado = moeda.format(total / 100);
-        valor.textContent = total_formatado;
-        fixo_valor.textContent = total_formatado;
-
-        if (!sabor) {
-            enviar.href = `https://wa.me/${contato.telefone}?text=${encodeURIComponent(contato.mensagens.cardapio)}`;
-            fixo.href = "#cardapio";
-            fixo.removeAttribute("target");
-            fixo.removeAttribute("rel");
-            fixo.textContent = "Escolher meu açaí";
-            return false;
-        }
-
-        const adicional = nutella.checked ? `Nutella (+ ${moeda.format(preco_nutella / 100)})` : "Sem Nutella";
-        const mensagem = `Olá, Shake Mix! Quero fazer este pedido:\n\n1 garrafa de açaí — 500 ml\n${sabor.rotulo ?? "Musse"}: ${sabor.nome}\nAdicional: ${adicional}\nValor dos itens: ${total_formatado}\n\nPode confirmar a disponibilidade, a taxa de entrega e o valor total?`;
-        const url = `https://wa.me/${contato.telefone}?text=${encodeURIComponent(mensagem)}`;
-        enviar.href = url;
-        fixo.href = url;
-        fixo.target = "_blank";
-        fixo.rel = "noopener noreferrer";
-        fixo.textContent = "Pedir no WhatsApp";
-        return true;
-    }
-
-    pedido.addEventListener("change", atualizar_pedido);
-    enviar.addEventListener("click", (evento) => {
-        if (!pedido.reportValidity() || !atualizar_pedido()) {
-            evento.preventDefault();
-        }
-    });
-    pedido.addEventListener("submit", (evento) => {
-        evento.preventDefault();
-        if (pedido.reportValidity()) {
-            enviar.click();
-        }
-    });
-    fixo.addEventListener("click", atualizar_pedido);
-    window.addEventListener("pageshow", atualizar_pedido);
-    sabores.disabled = false;
-    nutella.disabled = false;
-    atualizar_pedido();
-}
-
-iniciar_pedido();
 
 function iniciar_orbita() {
     const inicio = document.querySelector("#inicio");
@@ -332,7 +260,7 @@ function iniciar_orbita() {
     });
 
     window.addEventListener("wheel", (evento) => {
-        if (movimento_reduzido.matches || evento.ctrlKey || evento.defaultPrevented || !evento.cancelable || Math.abs(evento.deltaX) > Math.abs(evento.deltaY)) {
+        if (document.documentElement.classList.contains("carrinho_aberto") || movimento_reduzido.matches || evento.ctrlKey || evento.defaultPrevented || !evento.cancelable || Math.abs(evento.deltaX) > Math.abs(evento.deltaY)) {
             return;
         }
         const area = visual.getBoundingClientRect();
@@ -378,7 +306,7 @@ function iniciar_orbita() {
     hero.addEventListener("focusout", () => window.setTimeout(agendar_automatico, 0));
 
     document.addEventListener("keydown", (evento) => {
-        if (evento.key === "Escape") {
+        if (evento.key === "Escape" && !document.documentElement.classList.contains("carrinho_aberto")) {
             etapa_scroll = limite_scroll;
             acumulado_scroll = 0;
         }

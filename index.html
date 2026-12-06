@@ -9,6 +9,7 @@
     <link rel="icon" href="assets/logo_256.webp" type="image/webp">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+    <script src="carrinho.js" defer></script>
 </head>
 <body>
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -18,6 +19,7 @@
         <symbol id="icone_garrafa" viewBox="0 0 32 32"><path d="M12 3h8v5l3 5v14a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V13l3-5V3Zm0 4h8M9 17h14M9 24h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
         <symbol id="icone_conversa" viewBox="0 0 32 32"><path d="M27 15a11 11 0 0 1-11 11 12 12 0 0 1-5-1l-7 3 2-7a11 11 0 1 1 21-6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 12h12M10 17h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
         <symbol id="icone_entrega" viewBox="0 0 32 32"><path d="M3 9h16v15H3V9Zm16 5h6l4 6v4H19V14ZM1 14h8M1 19h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="9" cy="25" r="3" fill="var(--roxo)" stroke="currentColor" stroke-width="1.7"/><circle cx="24" cy="25" r="3" fill="var(--roxo)" stroke="currentColor" stroke-width="1.7"/></symbol>
+        <symbol id="icone_carrinho" viewBox="0 0 24 24"><path d="M2 3h3l2.6 12h11.8L22 7H6M9 20h.01M18 20h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     </svg>
 
     <header id="cabecalho">
@@ -32,6 +34,7 @@
                 <a href="#contato">Contato</a>
             </nav>
             <a class="botao cabecalho_btn" href="https://wa.me/5573981666018" data-pedido="geral" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Pedir no WhatsApp</a>
+            <button class="botao botao_borda cabecalho_carrinho" type="button" data-abrir-carrinho aria-haspopup="dialog" aria-controls="carrinho" hidden><svg aria-hidden="true"><use href="#icone_carrinho"/></svg>Carrinho <span class="carrinho_contagem" data-carrinho-quantidade>0</span></button>
         </div>
     </header>
 
@@ -128,9 +131,9 @@
                         </div>
                     </fieldset>
                     <label class="pedido_adicional"><input type="checkbox" id="pedido_nutella" name="nutella" disabled><span>Adicionar Nutella<small>Um toque a mais na sua garrafa</small></span><strong>+ R$ 7,00</strong></label>
-                    <div class="pedido_resumo"><span>Sua garrafa <small>500 ml · entrega a combinar</small></span><output id="pedido_valor" aria-live="polite">R$ 20,00</output></div>
-                    <a class="botao botao_roxo" id="pedido_enviar" href="https://wa.me/5573981666018" data-pedido="cardapio" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Pedir no WhatsApp</a>
-                    <p class="pedido_observacao">Confirme a disponibilidade, a entrega e o pagamento com a loja.</p>
+                    <div class="pedido_resumo"><span>Sua garrafa <small>500 ml · sem a taxa de entrega</small></span><output id="pedido_valor" aria-live="polite">R$ 20,00</output></div>
+                    <button class="botao botao_roxo" id="pedido_adicionar" type="submit" hidden><svg aria-hidden="true"><use href="#icone_carrinho"/></svg>Adicionar ao carrinho</button>
+                    <a class="botao botao_roxo" id="pedido_direto" href="https://wa.me/5573981666018" data-pedido="cardapio" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Pedir no WhatsApp</a>
                     <noscript><p class="pedido_observacao">Informe o sabor e o adicional diretamente na conversa pelo WhatsApp.</p></noscript>
                 </form>
             </div>
@@ -143,9 +146,9 @@
                     <p>Escolha seu açaí.<br>O resto a gente combina na conversa.</p>
                 </div>
                 <div class="passos">
-                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_garrafa"/></svg></div><h3>Escolha o seu</h3><p>Escolha seu sabor no cardápio e adicione Nutella, se quiser.</p></article>
-                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_conversa"/></svg></div><h3>Chame no WhatsApp</h3><p>Conte o que você quer e confirme os itens e o valor do seu pedido.</p></article>
-                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_entrega"/></svg></div><h3>Combine a entrega</h3><p>Informe sua região e combine a disponibilidade, a entrega e o pagamento.</p></article>
+                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_garrafa"/></svg></div><h3>Monte seu pedido</h3><p>Escolha os sabores e adicione as garrafas ao carrinho.</p></article>
+                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_entrega"/></svg></div><h3>Calcule a entrega</h3><p>Selecione seu bairro para ver a taxa e o total do pedido.</p></article>
+                    <article class="passo revela"><div class="passo_icone"><svg aria-hidden="true"><use href="#icone_conversa"/></svg></div><h3>Envie pelo WhatsApp</h3><p>Revise a mensagem e confirme a disponibilidade e o pagamento com a loja.</p></article>
                 </div>
             </div>
         </section>
@@ -154,8 +157,8 @@
             <div class="limite duvidas_conteudo">
                 <div class="revela"><p class="chamada">Antes de pedir</p><h2 id="duvidas_titulo">Pode perguntar.</h2><p class="duvidas_desc">Se ficar alguma dúvida, é só chamar a gente.</p></div>
                 <div class="perguntas revela">
-                    <details><summary>Quais são os sabores e os preços?<span aria-hidden="true"></span></summary><p>Na garrafa de 500 ml, os sabores com musse de morango, maracujá, leite Ninho ou paçoca custam R$ 20,00. Ovomaltine custa R$ 22,00. O adicional de Nutella custa R$ 7,00. Confirme a disponibilidade e a taxa de entrega com a loja.</p></details>
-                    <details><summary>Tem entrega para a minha região?<span aria-hidden="true"></span></summary><p>Informe seu bairro no WhatsApp para consultar a área atendida, a taxa e a previsão de entrega. Combine essas informações com a loja antes de confirmar.</p></details>
+                    <details><summary>Quais são os sabores e os preços?<span aria-hidden="true"></span></summary><p>Na garrafa de 500 ml, os sabores com musse de morango, maracujá, leite Ninho ou paçoca custam R$ 20,00. Ovomaltine custa R$ 22,00. O adicional de Nutella custa R$ 7,00. Consulte a taxa de entrega no carrinho.</p></details>
+                    <details><summary>Tem entrega para a minha região?<span aria-hidden="true"></span></summary><p>Abra o carrinho e selecione seu bairro para consultar a taxa de entrega. Se ele não estiver na lista, consulte a loja pelo WhatsApp.</p></details>
                     <details><summary>Como faço o pagamento?<span aria-hidden="true"></span></summary><p>As formas de pagamento são combinadas diretamente com a loja pelo WhatsApp, junto da confirmação do seu pedido.</p></details>
                 </div>
             </div>
@@ -183,6 +186,59 @@
         </p>
     </footer>
 
-    <div class="pedido_fixo"><div class="pedido_fixo_info"><span>Garrafa · 500 ml</span><strong id="pedido_fixo_valor">R$ 20,00</strong></div><a class="botao" id="pedido_fixo_btn" href="#cardapio">Escolher meu açaí</a></div>
+    <div class="pedido_fixo">
+        <div class="pedido_fixo_info"><span id="pedido_fixo_legenda">Garrafa · 500 ml</span><strong id="pedido_fixo_valor">R$ 20,00</strong></div>
+        <a class="botao" id="pedido_fixo_escolher" href="#cardapio">Escolher meu açaí</a>
+        <button class="botao" id="pedido_fixo_carrinho" type="button" data-abrir-carrinho aria-haspopup="dialog" aria-controls="carrinho" hidden>Ver carrinho <span class="carrinho_contagem" data-carrinho-quantidade>0</span></button>
+    </div>
+
+    <dialog id="carrinho" aria-labelledby="carrinho_titulo">
+        <div class="carrinho_painel">
+            <header class="carrinho_cabecalho">
+                <div><h2 id="carrinho_titulo">Seu carrinho</h2><p id="carrinho_quantidade" role="status" aria-atomic="true">Nenhuma garrafa</p></div>
+                <button class="carrinho_fechar" type="button" aria-label="Fechar carrinho" data-fechar-carrinho autofocus>×</button>
+            </header>
+            <div class="carrinho_conteudo">
+                <p id="carrinho_vazio" class="carrinho_vazio">Escolha um sabor no cardápio e adicione sua primeira garrafa.</p>
+                <ul id="carrinho_itens" class="carrinho_itens" aria-label="Itens do pedido"></ul>
+                <p id="carrinho_aviso" class="somente_leitor" role="status"></p>
+                <a class="carrinho_continuar" href="#cardapio" data-fechar-carrinho>Voltar ao cardápio</a>
+                <div class="carrinho_entrega">
+                    <h3><svg aria-hidden="true"><use href="#icone_entrega"/></svg>Entrega em Eunápolis</h3>
+                    <label for="carrinho_bairro">Bairro de entrega</label>
+                    <div class="carrinho_busca">
+                        <input id="carrinho_bairro" type="search" form="carrinho_envio" placeholder="Buscar bairro" autocomplete="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="carrinho_bairros" aria-describedby="carrinho_ajuda" required>
+                        <ul id="carrinho_bairros" class="carrinho_bairros" role="listbox" aria-label="Bairros de entrega" hidden></ul>
+                        <p id="carrinho_busca_status" class="carrinho_busca_status" role="status" hidden></p>
+                    </div>
+                    <p id="carrinho_ajuda">Não encontrou seu bairro? <a href="https://wa.me/5573981666018" target="_blank" rel="noopener noreferrer" data-pedido="frete">Consulte a loja</a>.</p>
+                </div>
+            </div>
+            <div class="carrinho_rodape">
+                <dl class="carrinho_totais" aria-live="polite" aria-atomic="true">
+                    <div><dt>Subtotal</dt><dd id="carrinho_subtotal">R$ 0,00</dd></div>
+                    <div><dt>Entrega</dt><dd id="carrinho_frete">A calcular</dd></div>
+                    <div class="carrinho_total"><dt>Total</dt><dd id="carrinho_total">—</dd></div>
+                </dl>
+                <form id="carrinho_envio" action="https://wa.me/5573981666018" method="get" target="_blank" rel="noopener noreferrer">
+                    <input type="hidden" name="text" id="carrinho_mensagem">
+                    <button class="botao" type="submit" disabled><svg aria-hidden="true"><use href="#icone_whatsapp"/></svg>Abrir pedido no WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
+    <template id="carrinho_item_modelo">
+        <li class="carrinho_item">
+            <div class="carrinho_item_info"><strong class="carrinho_item_nome"></strong><span class="carrinho_item_desc"></span></div>
+            <strong class="carrinho_item_valor"></strong>
+            <div class="carrinho_item_acoes">
+                <div class="carrinho_item_quantidade">
+                    <button type="button" data-acao="diminuir">−</button><span class="carrinho_item_numero"></span><button type="button" data-acao="aumentar">+</button>
+                </div>
+                <button class="carrinho_remover" type="button" data-acao="remover">Remover</button>
+            </div>
+        </li>
+    </template>
 </body>
 </html>
